@@ -28,7 +28,7 @@ Copyright (c) 2014-2025 Omar Cornut
 
 ## Demo media
 
-- `assets/rocket_overlay_minimal.mp4`
+- `assets/Nexys_External_3D.mp4`
 - `assets/demo.gif` (derived from the video above)
 - Provided by the project author for demonstration purposes.
 

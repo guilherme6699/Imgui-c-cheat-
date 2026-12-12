@@ -33,13 +33,13 @@ O projeto é uma vitrine de UI/UX: sidebar, busca global, grades de cards, toggl
 ## Demonstração
 
 <p align="center">
-  <a href="assets/rocket_overlay_minimal.mp4">
+  <a href="assets/Nexys_External_3D.mp4">
     <img src="assets/demo.gif" alt="Prévia animada do Nexys External" width="820">
   </a>
 </p>
 
 <p align="center">
-  <sub>Clique na prévia para assistir ao vídeo completo (<code>assets/rocket_overlay_minimal.mp4</code>).</sub>
+  <sub>Clique na prévia para assistir ao vídeo completo (<code>assets/Nexys_External_3D.mp4</code>).</sub>
 </p>
 
 | Fundo escuro | Fundo claro |
@@ -173,7 +173,7 @@ assets/
   demo.gif                       prévia animada para o README
   overlay-dark.png               screenshot sobre fundo escuro
   overlay-white.png              screenshot sobre fundo claro
-  rocket_overlay_minimal.mp4     vídeo de demonstração
+  Nexys_External_3D.mp4          vídeo de demonstração
 fonts/                           Inter + Font Awesome 6 (copiadas no build)
 include/
   app/Application.h              ciclo de vida do app
