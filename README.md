@@ -34,7 +34,7 @@ O projeto é uma vitrine de UI/UX: sidebar, busca global, grades de cards, toggl
 
 <p align="center">
   <a href="assets/Nexys_External_3D.mp4">
-    <img src="assets/demo.gif" alt="Prévia animada do Nexys External" width="820">
+    <img src="assets/nexys-demo.gif" alt="Prévia animada do Nexys External" width="820">
   </a>
 </p>
 
@@ -170,7 +170,7 @@ app.manifest                     DPI awareness / compatibilidade
 LICENSE                          licença MIT
 THIRD_PARTY_NOTICES.md           créditos de terceiros
 assets/
-  demo.gif                       prévia animada para o README
+  nexys-demo.gif                 prévia animada para o README
   overlay-dark.png               screenshot sobre fundo escuro
   overlay-white.png              screenshot sobre fundo claro
   Nexys_External_3D.mp4          vídeo de demonstração
