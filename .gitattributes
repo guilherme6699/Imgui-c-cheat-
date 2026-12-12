@@ -1,0 +1,13 @@
+* text=auto
+
+*.cpp   text
+*.h     text
+*.sln   text eol=crlf
+*.vcxproj text eol=crlf
+*.md    text
+*.manifest text
+
+*.png   binary
+*.gif   binary
+*.mp4   binary
+*.ttf   binary

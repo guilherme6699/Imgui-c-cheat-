@@ -1,0 +1,31 @@
+# Build output
+x64/
+Debug/
+Release/
+NexysExternal/
+*.obj
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.tlog
+*.recipe
+*.log
+*.exp
+*.lib
+*.exe
+
+# Visual Studio
+.vs/
+*.user
+*.vcxproj.user
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
